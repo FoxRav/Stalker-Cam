@@ -1,5 +1,7 @@
 # Stalker-Cam
 
+![Stalker-Cam UI screenshot](stalker-cam-UI.png)
+
 😄 **Origin story**
 
 This project started in a very practical (and slightly silly) way: I wanted to turn an old laptop into a *"stalker machine"* pointed at my kitchen window ☕👀 — and at the same time get hands-on practice with **YOLO-based object detection**.
