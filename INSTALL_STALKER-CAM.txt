@@ -1,0 +1,25 @@
+﻿STALKER-CAM - KÄYNNISTYSIKONI JA IKONI (Linux Mint / Cinnamon)
+
+Paketin tiedostot:
+- stalker-cam.png               (sovellusikoni)
+- Stalker-Cam.desktop           (desktop entry - malli)
+- install_stalker-cam.sh        (asennusskripti)
+- ui_camcount.py, camcount.py   (itse sovellus; pitää olla samassa kansiossa asennuksen aikana)
+
+Asennus (suositus):
+1) Laita nämä tiedostot samaan kansioon:
+   - install_stalker-cam.sh
+   - ui_camcount.py
+   - camcount.py
+   - stalker-cam.png
+
+2) Aja:
+   chmod +x install_stalker-cam.sh
+   ./install_stalker-cam.sh
+
+Tulos:
+- Sovellus kopioidaan: ~/.local/share/stalker-cam/
+- Käynnistin luodaan: ~/.local/share/applications/Stalker-Cam.desktop
+
+Jos kuvake ei näy heti:
+- Kirjaudu ulos/sisään, tai käynnistä Cinnamon uudelleen.
